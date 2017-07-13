@@ -17,5 +17,11 @@ We can think of the co-occurrence network as an association map between the conc
 
 Notice that both types of information emerge from the conversation as a whole. No individual informant knows it (not, at least, without looking at the network). In this sense, they are really _collective intelligence_. An additional attractive property is that, since the community is unaware of it, it is unbiased by it.
 
+### How to use it
+
+Filter out low-`k` (weak) co-occurrences to see the main structure of the conversation. OpenCare data, for example, have a very clear structure: everything is connected, but the conversations resolve in clusters of mutually tightly connected codes, with some "bridges" to connect the clusters to one another. 
+
+![The code co-occurrence network in OpenCare, June 2017. Edges with k < 5 have been filtered out.](scaling-digital-ethnography/INSCI 2017 submission/images/edgeForce4.png)
+
 For a more structured discussion of the code co-occurrence network in the context of digital ethnography, read [this paper](https://github.com/opencarecc/scaling-digital-ethnography/blob/master/INSCI%202017%20submission/insci-2017-opencare.pdf) (especially Section 2). 
 
