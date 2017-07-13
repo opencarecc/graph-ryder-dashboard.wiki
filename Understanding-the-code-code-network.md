@@ -9,9 +9,11 @@ GraphRyder also _links_ codes into a network, the *code-code network*. To the be
 
 The code-code network is undirected (`A => B` is not the same as  `B => A`) and weighted (the edge has a weight of `k` if `A` co-occurs with `B` on `k` different contributions).
 
-We can think of the co-occurrence network as an association map between the concepts expressed by the codes. A higher edge weight `k` indicates a stronger group-level association between the two codes connected by the edge. It carries information on how informants connect all the key concepts that have emerged from the study, as seen by the ethnographer(s). There are two parts to this information:
+We can think of the co-occurrence network as an association map between the concepts expressed by the codes. It carries information on how informants connect all the key concepts that have emerged from the study, as seen by the ethnographer(s). There are two parts to this information:
 
 1. *Which codes connect to which other codes*. For example, the network could be disconnected into "islands" of codes, with no code in each of the islands ever occurring with any code in any of the other islands. This would be a strong indication that the informants think there are entirely separate, mutually independent sides to the problem at hand. In a less extreme variant of the same scenario, the network could be highly [modular](https://en.wikipedia.org/wiki/Modularity_(networks)).
 
-1. *Which connections are strongest*. 
+1. *Which connections are strongest*. A higher edge weight `k` indicates a stronger group-level association between the two codes connected by the edge. Highest-`k` edges indicate the connections that arise most frequently in the conversation.
+
+Notice that both types of information emerge from the conversation as a whole. No individual informant knows it (not, at least, without looking at the network). In this sense, they are really _collective intelligence_. An additional attractive property is that, since the community is unaware of it, it is unbiased by it.
 
