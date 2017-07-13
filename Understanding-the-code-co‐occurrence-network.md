@@ -21,7 +21,7 @@ Notice that both types of information emerge from the conversation as a whole. N
 
 Filter out low-`k` (weak) co-occurrences to see the main structure of the conversation. OpenCare data, for example, have a very clear structure: everything is connected, but the conversations resolve in clusters of mutually tightly connected codes, with some "bridges" to connect the clusters to one another. 
 
-![The code co-occurrence network in OpenCare, June 2017. Edges with k < 5 have been filtered out.](scaling-digital-ethnography/INSCI 2017 submission/images/edgeForce4.png)
+![The code co-occurrence network in OpenCare, June 2017. Edges with k < 5 have been filtered out.](https://github.com/opencarecc/scaling-digital-ethnography/blob/master/INSCI%202017%20submission/images/edgeForce4.png)
 
 For a more structured discussion of the code co-occurrence network in the context of digital ethnography, read [this paper](https://github.com/opencarecc/scaling-digital-ethnography/blob/master/INSCI%202017%20submission/insci-2017-opencare.pdf) (especially Section 2). 
 
