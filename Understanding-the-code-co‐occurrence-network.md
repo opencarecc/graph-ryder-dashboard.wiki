@@ -1,4 +1,4 @@
-GraphRyder helps navigate large ethnographic datasets like OpenCare's. It does so in two main ways.
+GraphRyder helps make sense of large ethnographic datasets like OpenCare's. It does so in two main ways.
 
 ### Counting codes
 GraphRyder _counts_ codes, and arranges them by decreasing number of occurrences. This is found in the Code View (formerly Tag View) page, as a list to the right of the graph. This list tells us which ethnographic codes are more frequently associated with contributions in the conversation. All software applications for ethnographic research have this functionality. 
