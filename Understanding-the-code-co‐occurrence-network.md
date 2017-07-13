@@ -5,7 +5,7 @@ GraphRyder _counts_ codes, and arranges them by decreasing number of occurrences
 
 ### Linking codes
 
-GraphRyder also _links_ codes into a network, the *code-code network*. To the best of our knowledge, no other ethnographic software does this. The network is induced by representing codes as nodes. Two codes are connected if they appear together on the same contribution. Co-occurrence is an indication that at least one informant has felt the need to reference both codes in the same argument. It is a "vote" for the two concepts augmenting each other in the context of the problem being studied. 
+GraphRyder also _links_ codes into a network, the *code co-occurrence network*. To the best of our knowledge, no other ethnographic software does this. The network is induced by representing codes as nodes. Two codes are connected if they appear together on the same contribution. Co-occurrence is an indication that at least one informant has felt the need to reference both codes in the same argument. It is a "vote" for the two concepts augmenting each other in the context of the problem being studied. 
 
 The code-code network is undirected (`A => B` is not the same as  `B => A`) and weighted (the edge has a weight of `k` if `A` co-occurs with `B` on `k` different contributions).
 
