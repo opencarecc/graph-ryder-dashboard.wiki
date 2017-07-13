@@ -17,7 +17,7 @@ We can think of the co-occurrence network as an association map between the conc
 
 Notice that both types of information emerge from the conversation as a whole. No individual informant knows it (not, at least, without looking at the network). In this sense, they are really _collective intelligence_. An additional attractive property is that, since the community is unaware of it, it is unbiased by it.
 
-### How to use it
+### How to use the co-occurrence network
 
 1. Filter out low-`k` (weak) co-occurrences to discover the high-level structure of the conversation. This is done from the code co-occurrence view (formerly "tag view full"). Click on the cog icon, select a value for `k` and click "Go". OpenCare data, for example, have a very clear structure: everything is connected, but the conversations resolve in clusters of mutually tightly connected codes, with some "bridges" to connect the clusters to one another (see figure below). 
 1. Filter low-`k` co-occurrences back in and explore the neighbourhood of codes you are interested in to discover "novel" associations. In OpenCare, an interesting starting point is `police brutality`, which links to `translation`. If you find a novel association interesting, it makes sense to understand why informants made that association. This is done by clicking on the eye icon in the code view, then on the edge you are interested in. This brings up a list of contributions that carry both codes, and therefore connect them. 
