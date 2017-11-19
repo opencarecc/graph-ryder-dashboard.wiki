@@ -4,6 +4,13 @@ At any given moment, there are several projects going on at the same time in Edg
 
 The convention used in Edgeryders to identify Graphryder-ready material is to use tags. The naming scheme for the tags is `ethno-PROJECTNAME`. These are Discourse native tags, not to be confused with the ethnographic codes. The OpenCare project is identified by the tag `ethno-opencare`. The Open Village MENA project by the tag `ethno-openvillage-mena` and so on. 
 
+The general scheme for populating a Graphryder instance, so, is the following:
+
+1. Get all contributions (topics, with the related posts) that are tagged with the corresponding tag. For example, OpenCare is at https://edgeryders.eu/tags/ethno-opencare. 
+* Get all users who authored these contributions.
+* Get all annotations that refer to these contributions
+* Get all ethnographic codes that were used for those annotations.
+
 APIs work as follows.
 
 Contributions are consumed through standard Discourse APIs. Documentation is accessible [here](http://docs.discourse.org/). Additional information available in the https://meta.discourse.org community of developers. 
