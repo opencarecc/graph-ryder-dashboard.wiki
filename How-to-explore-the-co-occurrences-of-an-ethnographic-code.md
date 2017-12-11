@@ -7,4 +7,6 @@ Imagine we are interested in a particular code, and we want to explore its conne
 1. Start typing a code in the search box – for example `food`. The autocomplete function suggests possibilities. Choose one. 
 1. The node-link diagram shows the ego network of the code you have selected. The central node represents that cod. The other nodes represent all the codes that co-occur with it. 
 1. Codes are stored as labels of the nodes. To visualise them, move the `Display labels on nodes` slider to the right, towards `All`.
-1. To find out which codes are co-occurring with our central code the most, move the 
+1. To find out which codes are co-occurring with our central code the most, move the `Co-occurrence intensity`slider to the right, towards `Strong`. 
+1. To find out more about what the community means by asserting that two codes are connected, click on the interactor with the icon of the eye, then click any edge. On the right side of the screen, a list of all the contributions in which _both_ codes occur appears. 
+1. Clicking on the icon of any of these contributions, the full text appears. 
